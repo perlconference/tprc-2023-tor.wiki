@@ -32,7 +32,7 @@ Maybe start Broad to specific:
 * * Application Packaging
 * * Application Installation/Distribution (for fun or for _actual_ profit)
 
-Miscellaneous
+* Miscellaneous
 * * Perl & Hardware
 * * Perl in Unexpected Places
 * * Perl and Infosec
