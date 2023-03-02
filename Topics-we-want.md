@@ -14,7 +14,7 @@ Maybe start Broad to specific:
 
 * Application Areas
 * * Artificial Intelligence
-* * Big Data
+* * Big Data (data mining, knowledge discovery)
 * * Bioinformatics
 * * Computer Science & Algorithms
 * * Computer Vision
