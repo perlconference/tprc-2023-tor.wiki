@@ -26,10 +26,15 @@ Maybe start Broad to specific:
 * * How Tos
 * * FFIs and Shared Libraries
 
-* Perl on Windows
-* * GUI Development, Packaging, Distribution (for fun or for profit)
+* Perl Application Development for Windows
+* * State of the Union?
+* * GUI Development
+* * Application Packaging
+* * Application Installation/Distribution (for fun or for _actual_ profit)
 
 Miscellaneous
 * * Perl & Hardware
 * * Perl in Unexpected Places
 * * Perl and Infosec
+* * Perl as a super power: data hoarding, archiving, retro-computing
+* * Other cool uses and opportunities for Perl
