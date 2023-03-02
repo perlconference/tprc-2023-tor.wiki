@@ -36,5 +36,5 @@ Maybe start Broad to specific:
 * * Perl & Hardware
 * * Perl in Unexpected Places
 * * Perl and Infosec
-* * Perl as a super power: data hoarding, archiving, retro-computing
+* * Perl as a super power: data hoarding, archiving, retro-computing, non-technical `$WORK`
 * * Other cool uses and opportunities for Perl
