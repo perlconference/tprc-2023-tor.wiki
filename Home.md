@@ -6,7 +6,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [[Links To Slides|Links-To-Slides]]
 * [conference IRC](https://kyzn.org/2017-06-19-how-to-join-yapc-on-irc-perl-org.html)
 * [Hallway++](https://shadowcat.co.uk/blog/matt-s-trout/hwppna-2013/)
-* [[Hackathons|Hackathons]] - now officially pre-and-post-conference
+* [[Hackathons|Hackathons]]
 * [[Local Restaurants|Local-Restaurants]]
 * [[Fun Things to do in Toronto|Toronto-Activities]]
 
