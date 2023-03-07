@@ -1,1 +1,1 @@
-> Still deciding if attending, but having a Raku BOF will definitely influence my decision! --Will Coleda aka @coke
+> Still deciding if attending, but having a Raku BOF will definitely influence my decision! --Will Coleda aka [@coke](https://github.com/coke)
