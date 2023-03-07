@@ -1,0 +1,1 @@
+> Still deciding if attending, but having a Raku BOF will definitely influence my decision! --Will Coleda 
