@@ -1,0 +1,30 @@
+A list of things to do near the conference venue, highlighting what's available for families of conference attendees during the conference.
+
+Walking times are included to give you an idea of distance; of course, you can take transit or grab a taxi instead. Driving is possible, but keep in mind that parking in Toronto is not cheap.
+
+## Points of Interest really close to the venue:
+
+* Nathan Phillips Square, with Toronto City Hall, the reflecting pool and the TORONTO sign
+* Toronto Eaton Centre, Canada's largest shopping centre
+* Yonge Dundas Square (perhaps the Canadian version of NYC's Times Square)
+
+## Points of Interest close by:
+
+* Hockey Hall of Fame, 34 Yonge St. (17 minute walk)
+* Textile Museum of Canada, 55 Centre Ave (3 minute walk)
+* Royal Ontario Museum, 100 Queen's Park (24 minute walk)
+* Queen's Park (18 minute walk)
+* Bata Shoe Museum, 327 Bloor St W (31 minute walk)
+* Rogers Centre, CN Tower, Ripley's Aquarium, 290 Bremmner Blvd (24 minute walk)
+* Scotiabank Arena, 40 Bay St. (18 minutes walk)
+
+## Neighborhoods
+
+* Kensington Market, Chinatown West (20 minute walk)
+* Distillery District (36 minute walk)
+* Waterfront Toronto, with ferry service to the Toronto Islands (22 minute walk)
+* Yorkville (30 minute walk)
+
+## Day trips
+* [Toronto Zoo](https://www.torontozoo.com/) (40 minute drive)
+* Niagara Falls, Ontario (90 minute drive)
