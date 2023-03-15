@@ -8,6 +8,10 @@ Walking times are included to give you an idea of distance; of course, you can t
 * Toronto Eaton Centre, Canada's largest shopping centre
 * Yonge Dundas Square (perhaps the Canadian version of NYC's Times Square)
 
+## Events
+
+* July 14 (Friday) @ 7:07pm the [Toronto Blue Jays](https://www.mlb.com/bluejays) host the Diamondbacks of Arizona
+
 ## Points of Interest close by:
 
 * Hockey Hall of Fame, 34 Yonge St. (17 minute walk)
