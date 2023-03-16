@@ -1,6 +1,6 @@
 This wiki is for planning things like social activities, BOFs, ad-hoc hackathons, and anything else that isn't an official part of the conference.
 
-* [TPRC 2022 Home Page](http://www.tprc.to/tprc-2023-tor/)
+* [TPRC 2023 Home Page](http://www.tprc.to/tprc-2023-tor/)
 * [About Lightning Talks](https://tprc.to/tprc-2023-tor/lightning-talks/)
 * [[Conference FAQ]]
 * [[Links To Slides|Links-To-Slides]]
