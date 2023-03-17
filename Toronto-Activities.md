@@ -21,6 +21,7 @@ Walking times are included to give you an idea of distance; of course, you can t
 * Bata Shoe Museum, 327 Bloor St W (31 minute walk)
 * Rogers Centre, CN Tower, Ripley's Aquarium, 290 Bremmner Blvd (24 minute walk)
 * Scotiabank Arena, 40 Bay St. (18 minutes walk)
+* I remember Dave Rolsky talking about [Wall Climbing](https://basecampclimbing.ca/queen/); that's not too far away.
 
 ## Neighborhoods
 
