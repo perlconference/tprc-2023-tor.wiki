@@ -32,3 +32,10 @@ Walking times are included to give you an idea of distance; of course, you can t
 ## Day trips
 * [Toronto Zoo](https://www.torontozoo.com/) (40 minute drive)
 * Niagara Falls, Ontario (90 minute drive)
+
+## The Theatre District
+* Roy Thomson Hall doesn't have a calendar for July available yet. [Link](https://roythomsonhall.mhrth.com/tickets/?facility_no=13) for when they do appear.
+* Princess of Wales has Hamilton and Hadestown the week of July 9-15. [Link](https://www.mirvish.com/whats-on/calendar/2023/07?).
+* Bell Lightbox doesn't have a calendar for July available yet. [Link](https://www.tiff.net/calendar) for when they do appear.
+* St Lawrence Centre for the Arts doesn't have July available yet. [Link](https://tolive.com/Concerts) for when they do.
+* Meridian Hall (next door to the previous venue) appears to have the same website.
