@@ -1,0 +1,3 @@
+The standard transportation link from the Pearson website is [here](https://www.torontopearson.com/en/transportation-and-parking). That gives you an overview of what's going on.
+
+If you're comfortable taking transit, there a TTC (city) express bus that zooms down to Kipling subway station every half hour. Take the subway to St. Patrick station (changing lines at St. George), and you're five minutes away from the hotel. You only pay to get into the system -- for this trip, you won't need a transfer. The fare's $3.25, or you can also buy a Presto card and go cashless.
