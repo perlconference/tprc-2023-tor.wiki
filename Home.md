@@ -9,6 +9,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [[Hackathons|Hackathons]]
 * [[Local Restaurants|Local-Restaurants]]
 * [[Fun Things to do in Toronto|Toronto-Activities]]
+* [[Family Night|Family-Night]]
 
 ## BOFs
 
