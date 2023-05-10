@@ -24,6 +24,7 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 ## Pre-Conference Activities
 
 * [[Arrival Dinner|arrival-dinner]]
+* [[Alt Arrival Dinner|alt-arrival-dinner]]
 
 ## Post-Conference Activities
 
