@@ -17,6 +17,6 @@ I'm (Ingy) still working out the details but I think this will not be a traditio
 
 ### Who is coming and how many:
 
-* 1 - [Ingy d̈́öt Net](/ingydotnet)
+* 1 - [Ingy döt Net](/ingydotnet)
 * 1 - [Todd R](/toddr)
 * 1 - [Lee J](/leejo)
