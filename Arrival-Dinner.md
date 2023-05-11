@@ -9,7 +9,7 @@ Found this description online:
 > The Rec Room redefines the meaning of fun with over 40,000 sq. feet of great games, mouth-watering eats and amazing entertainment, all packed under one roof! With Canadian-inspired cuisine, virtual reality, arcades games, live entertainment, and more, The Rec Room is the ultimate gathering place to grab a pint, host an event, or just play.
 
 * It has both indoor and outdoor seating.
-* I've told [Dave Rolsky](/autarch) that the alternate arrival dinner folks should drop by afterwards for fun and games and beer.
+* I've told [Dave Rolsky](/autarch) that the [alternate arrival dinner](https://github.com/perlconference/tprc-2023-tor/wiki/Alt-Arrival-Dinner) folks should drop by afterwards for fun and games and beer.
 * I've eaten at this place before and it was great.
 * [Some of their pics of the place](https://www.therecroom.com/toronto-roundhouse/photo-gallery)
 
