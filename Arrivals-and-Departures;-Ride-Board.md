@@ -1,5 +1,9 @@
 
 # Arrivals
+
+## Saturday 7/8
+* [Dave Rolsky](https://github.com/autarch) at YYZ 6:24 PM
+
 ## Sunday 7/9
 * [toddr](https://github.com/toddr) Will be arriving YYZ at 4:18 PM
 * Makoto arriving by train
@@ -17,4 +21,5 @@
 * [toddr](https://github.com/toddr) Will be departing YYZ 6:30 PM
 
 ## Saturday 7/15
+* [Dave Rolsky](https://github.com/autarch) at YYZ 11:25 AM
 * [Lee J](/leejo) YYZ at 8:45 PM
