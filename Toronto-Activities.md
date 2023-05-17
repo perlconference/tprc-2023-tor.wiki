@@ -11,6 +11,7 @@ Walking times are included to give you an idea of distance; of course, you can t
 ## Events
 
 * July 14 (Friday) @ 7:07pm the [Toronto Blue Jays](https://www.mlb.com/bluejays) host the Diamondbacks of Arizona
+* The [Toronto Summer Music Festival](https://torontosummermusic.com/) has several chamber concerts scheduled the week of the conference.
 
 ## Points of Interest close by:
 
