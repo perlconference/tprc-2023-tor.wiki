@@ -18,8 +18,8 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 * [[Raku BOF]]
 * [[Perl Mongeresses BOF]]
 * [[Rock Climbing BOF]]
+* [[For Profit Perl BOF]]
 * [[Game Night]]
-
 
 ## Pre-Conference Activities
 
