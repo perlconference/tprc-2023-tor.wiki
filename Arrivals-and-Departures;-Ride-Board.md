@@ -2,24 +2,24 @@
 # Arrivals
 
 ## Saturday 7/8
-* [Dave Rolsky](https://github.com/autarch) at YYZ 6:24 PM
+* 18:24 YYZ - [Dave Rolsky](https://github.com/autarch)
 
 ## Sunday 7/9
-* [toddr](https://github.com/toddr) Will be arriving YYZ at 4:18 PM
+* 16:18 YYZ - [toddr](https://github.com/toddr)
 * Makoto arriving by train
-* [Lee J](/leejo) YYZ at 6:40 PM
+* 18:40 YYZ - [Lee J](/leejo)
 
 ## Monday 7/10
-* [Gene](https://tprc2023.sched.com/gene103) will be arriving YYZ at 5PM Monday - Share an Uber? :)
+* 17:00 YYZ - [Gene](https://tprc2023.sched.com/gene103) - Share an Uber? :)
 
 # Departures
 
 ## Thursday 7/13
-* Makoto leaving YYZ at 6:50pm
+* 18:50 YYZ - Makoto
 
 ## Friday 7/14
-* [toddr](https://github.com/toddr) Will be departing YYZ 6:30 PM
+* 18:30 YYZ - [toddr](https://github.com/toddr)
 
 ## Saturday 7/15
-* [Dave Rolsky](https://github.com/autarch) at YYZ 11:25 AM
-* [Lee J](/leejo) YYZ at 8:45 PM
+* 11:25 YYZ - [Dave Rolsky](https://github.com/autarch)
+* 18:45 YYZ - [Lee J](/leejo)
