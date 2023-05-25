@@ -26,9 +26,9 @@ Recommended
 
 The conference will have several people coordinating the Hackathon space that leaders of small and larger projects should coordinate with. Let them help you with all the things you need outside your actual project.
 
-Large projects will generally focus on pick up tasks for first time and one off contributors. As project leader _your goal then is to ensure volunteers have a positive experience_ trying to contribute. Expect to spend all your time quickly triaging problems to other people who can spend more time unblocking them.
+Large projects will generally focus on pick up tasks for first time and one off contributors. As project leader **your goal then is to ensure volunteers have a positive experience** trying to contribute. Expect to spend all your time quickly triaging problems to other people who can spend more time unblocking them.
 
-Small projects may have specific problems they are looking for help with. If so, let the Hackathon space coordinators know so they can help find people to assist. If you're offering a small number of pick up tasks, whilst you may then have time to code _you should focus on volunteers having a positive experience_.
+Small projects may have specific problems they are looking for help with. If so, let the Hackathon space coordinators know so they can help find people to assist. If you're offering a small number of pick up tasks, whilst you may then have time to code **you should focus on volunteers having a positive experience**.
 
 Remember that everyone is a volunteer and they are offering their time to you as a gift. Help them make that time enjoyable, feel welcome, and overcome any imposter syndrome.
 
@@ -39,7 +39,7 @@ Remember that everyone is a volunteer and they are offering their time to you as
  - Create issues with clear problem statements and attainable outcomes
  - Label those issues to help volunteers pick them up
   - Githubs default is `Good First Issue`
-  - You might also try the (first-timers-only)[https://blogs.perl.org/users/dean/2023/05/welcome-new-contributors-with-the-first-timers-only-tag.html] label paired with `tprchackathon`
+  - You might also try the [first-timers-only](https://blogs.perl.org/users/dean/2023/05/welcome-new-contributors-with-the-first-timers-only-tag.html) label paired with `tprchackathon`
   - Other labels include `up-for-grabs`, `jump-in`, `help wanted`.
  - Ensure that a project development environment can be quickly started using Vagrant or Docker
  - Write a guide to getting the project development environment started
