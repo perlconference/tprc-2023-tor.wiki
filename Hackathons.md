@@ -44,6 +44,7 @@ Remember that everyone is a volunteer and they are offering their time to you as
  - Ensure that a project development environment can be quickly started using Vagrant or Docker
  - Write a guide to getting the project development environment started
    - It's okay to limit what OS etc you can support people developing on. Be clear up front and peoples expectations will be managed
+   - Consider print copies using the Hotels printer and hand them out
 
 ### Recording Success and Acknowledging Contributions
 
