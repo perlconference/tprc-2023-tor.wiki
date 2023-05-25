@@ -56,3 +56,4 @@ Not everyone will want their photo taken. Please ask permission and be aware of 
 
 # Planned attendance
 * Dean Hamstead
+* Olaf Alders (MetaCPAN)
