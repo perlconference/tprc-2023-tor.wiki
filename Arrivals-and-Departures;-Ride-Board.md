@@ -23,11 +23,11 @@
 
 ## Friday 7/14
 * 18:30 YYZ - [toddr](https://github.com/toddr)
+* 19:25 YYZ - Bob K on [AC 1095](https://flightaware.com/live/flight/ACA1095)
 
 ## Saturday 7/15
 * AM car - R Geoffrey Avery - to Philadelphia
 * 11:25 YYZ - [Dave Rolsky](https://github.com/autarch)
 * 13:10 YYZ✈️ATL on [DAL 2946](https://flightaware.com/live/flight/DAL2946/) - [Bruce](https://github.com/Util) and Sarah Gray
 * 18:45 YYZ - [Lee J](/leejo)
-* 19:25 YYZ - Bob K on [AC 1095](https://flightaware.com/live/flight/ACA1095)
 * 23:50 YYZ - [Dimitrios Kechagias](/dkechag)
