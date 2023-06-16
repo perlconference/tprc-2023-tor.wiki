@@ -3,6 +3,7 @@
 
 ## Saturday 7/8
 * 18:24 YYZ - [Dave Rolsky](https://github.com/autarch)
+* 19:00 YYZ - Bob K on [AC 1092](https://flightaware.com/live/flight/ACA1092)
 
 ## Sunday 7/9
 * 13:08 ATL✈️YYZ on [JZA 8950](https://flightaware.com/live/flight/JZA8950/) - [Bruce](https://github.com/Util) and Sarah Gray
@@ -28,4 +29,5 @@
 * 11:25 YYZ - [Dave Rolsky](https://github.com/autarch)
 * 13:10 YYZ✈️ATL on [DAL 2946](https://flightaware.com/live/flight/DAL2946/) - [Bruce](https://github.com/Util) and Sarah Gray
 * 18:45 YYZ - [Lee J](/leejo)
+* 19:25 YYZ - Bob K on [AC 1095](https://flightaware.com/live/flight/ACA1095)
 * 23:50 YYZ - [Dimitrios Kechagias](/dkechag)
