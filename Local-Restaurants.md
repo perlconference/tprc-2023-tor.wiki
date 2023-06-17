@@ -19,7 +19,7 @@ Time and price estimate provided by The Google's maps.  A 'B' with the price sho
 
 * 13 min - 230 Adelaide - [Copacabana Brazilian Steakhouse](https://www.thecopa.ca/) - $$$B - Rodizio ($80 dinner meat on swords)
 
-* 22 min - 65 Front - [WVRST](https://wvrst.com/) - - German
+* 22 min - 65 Front - [WVRST](https://wvrst.com/) - B - German
 
 
 
