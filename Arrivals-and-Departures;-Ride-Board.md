@@ -15,6 +15,7 @@
 * AM car - R Geoffrey Avery - from Philadelphia
 * 16:05 YYZ - [Dimitrios Kechagias](/dkechag)
 * 17:00 YYZ - [Gene](https://tprc2023.sched.com/gene103) - Share an Uber? :)
+* 17:00 YYZ - Daina on Delta 1394
 
 # Departures
 
@@ -22,6 +23,7 @@
 * 18:50 YYZ - Makoto
 
 ## Friday July 14
+* 16:00 YYZ - Daina on Delta 1394
 * 18:30 YYZ - [toddr](https://github.com/toddr)
 * 19:25 YYZ - Bob K on [AC 1095](https://flightaware.com/live/flight/ACA1095)
 
