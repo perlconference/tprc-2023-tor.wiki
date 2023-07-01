@@ -30,6 +30,7 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 
 * [[Toronto Blue Jays host Arizona Diamondbacks Friday night|blue-jays-game]]
 * [[Niagara Falls Visit|niagara-falls-visit]]
+* [[IMAX Film|imax-film]]
 
 ## Accommodations
 
