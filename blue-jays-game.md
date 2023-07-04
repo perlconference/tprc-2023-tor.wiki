@@ -13,3 +13,4 @@ More details as we get closer, but for now just know it exists so you can plan t
 ## Sign up here
 
 * R Geoffrey Avery
+* Walt Mankowski
