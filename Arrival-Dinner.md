@@ -2,7 +2,9 @@
 ### Date/Time: Monday July 10th - 5:30pm - 9pm (or Midnight :)
 ### Address: 255 Bremner Blvd, Toronto, ON M5V 3M9, Canada
 ### Directions: https://goo.gl/maps/idk4j8PVtZErmgGZ8
-#### Organizer: [Ingy döt Net](/ingydotnet) — https://matrix.to/#/@ingy:yaml.io — https://web.libera.chat/#tprc @ingy — ingy@ingy.net
+### Organizers:
+* [Ingy döt Net](/ingydotnet) — https://matrix.to/#/@ingy:yaml.io — https://web.libera.chat/#tprc @ingy — ingy@ingy.net
+* [Olaf Alders](/oalders)
 
 The Rec Room is a really cool place that is both bar/restaurant and games arcade. It's down by Lake Ontario, a 20 minute walk or 8 minute taxi from the DoubleTree.
 Found this description online:
