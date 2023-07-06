@@ -4,6 +4,8 @@ This isn’t a session for axe-grinding, just a no-agenda time for us to meet, c
 
 Normally we do this at lunch, but since lunch isn't being served with this conference, we'll do it at breakfast.  I'll hold a table for us with a sign on Thursday morning.  See you then.
 
+[Event page: Perl Mongeresses BoF](https://tprc2023.sched.com/event/1OXZd/perl-mongeresses-bof)
+
 ## Planned attendees
 
 * GeekRuthie
