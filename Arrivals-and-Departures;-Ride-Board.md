@@ -6,6 +6,7 @@
 * 19:00 YYZ - Bob K on [AC 1092](https://flightaware.com/live/flight/ACA1092)
 
 ## Sunday July 9
+* 11:18 YYZ - David Shere [AAL5020](https://globe.adsb.fi/?filterCallSign=^(AAL5020))
 * 13:08 ATL✈️YYZ on [JZA 8950](https://flightaware.com/live/flight/JZA8950/) - [Bruce](https://github.com/Util) and Sarah Gray
 * 16:18 YYZ - [toddr](https://github.com/toddr)
 * Makoto arriving by train
@@ -24,6 +25,7 @@
 * 18:50 YYZ - Makoto
 
 ## Friday July 14
+* 12:00 YYZ - David Shere [AAL5020](https://globe.adsb.fi/?filterCallSign=^(AAL5020))
 * 16:00 YYZ - Daina (daina@xmission.com) on Delta 1394
 * 18:30 YYZ - [toddr](https://github.com/toddr)
 * 19:25 YYZ - Bob K on [AC 1095](https://flightaware.com/live/flight/ACA1095)
