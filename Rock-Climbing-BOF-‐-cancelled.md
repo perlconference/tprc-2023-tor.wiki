@@ -1,3 +1,5 @@
+*Dave hurt his back and will not be going climbing.* If someone else wants to organize this feel free to uncancel it!
+
 There are a few gyms within 20 minutes or so by walking or public transportation. Two are all bouldering and one is a mix of bouldering and route (roped) climbing.
 
 * [Basecamp Climbing Queen West](https://basecampclimbing.ca/queen/) - bouldering only
@@ -10,4 +12,4 @@ We'll leave from the hotel lobby around 6:30 on Tuesday, July 22, after the mixe
 
 Please RSVP here:
 
-* Dave Rolsky
+* 
