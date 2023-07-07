@@ -15,7 +15,7 @@ Found this description online:
 * We've told [Dave Rolsky](/autarch) that the [alternate arrival dinner](https://github.com/perlconference/tprc-2023-tor/wiki/Alt-Arrival-Dinner) folks should drop by afterwards for fun and games and beer.
 * [Some of their pics of the place](https://www.therecroom.com/toronto-roundhouse/photo-gallery)
 
-This will not be a traditional arrival dinner where we reserve tables and all eat dinner at the same time. Ingy and Olaf are planning to get there at 5:30pm and stay until at least 9pm. People can show up when they want and find a table with other people to eat food. We will attempt to make sure people find each other. If you are having trouble, find one of them. We're encouraging people to wear their conference badges. We'll bring over the conference badges that have not yet been picked up by 5pm, so if you haven't picked yours up yet, you can get it from us at the restaurant.
+This will not be a traditional arrival dinner where we reserve tables and all eat dinner at the same time. Ingy and Olaf are planning to get there at 5:30pm and stay until at least 9pm. People can show up when they want and find a table with other people to eat food. We will attempt to make sure people find each other. If you are having trouble, find us (Ingy or Olaf) and we'll help you get settled in. We're encouraging people to wear their conference badges. We'll bring over the conference badges that have not yet been picked up by 5pm, so if you haven't picked yours up yet, you can get it from us at the restaurant.
 
 ### Who is coming and how many:
 
