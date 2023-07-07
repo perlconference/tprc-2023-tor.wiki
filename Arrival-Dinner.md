@@ -11,17 +11,12 @@ Found this description online:
 > The Rec Room redefines the meaning of fun with over 40,000 sq. feet of great games, mouth-watering eats and amazing entertainment, all packed under one roof! With Canadian-inspired cuisine, virtual reality, arcades games, live entertainment, and more, The Rec Room is the ultimate gathering place to grab a pint, host an event, or just play.
 
 * It has both indoor and outdoor seating.
-* I've told [Dave Rolsky](/autarch) that the [alternate arrival dinner](https://github.com/perlconference/tprc-2023-tor/wiki/Alt-Arrival-Dinner) folks should drop by afterwards for fun and games and beer.
-* I've eaten at this place before and it was great.
+* I (Ingy) have eaten at this place before and it was great.
+* We've told [Dave Rolsky](/autarch) that the [alternate arrival dinner](https://github.com/perlconference/tprc-2023-tor/wiki/Alt-Arrival-Dinner) folks should drop by afterwards for fun and games and beer.
 * [Some of their pics of the place](https://www.therecroom.com/toronto-roundhouse/photo-gallery)
 
-I'm (Ingy) still working out the details but I think this will not be a traditional arrival dinner where we reserve tables and all eat dinner at the same time. I'm planning to get there at 5:30pm and stay until at least 9pm. People can show up when they want and find a table with other people to eat food. I'm encouraging people to wear their conference badges. I'll have someone bring over the conference badges that have not yet been picked up around 6pm,so if you haven't picked yours up yet, you can get it from me at the restaurant.
+This will not be a traditional arrival dinner where we reserve tables and all eat dinner at the same time. Ingy and Olaf are planning to get there at 5:30pm and stay until at least 9pm. People can show up when they want and find a table with other people to eat food. We will attempt to make sure people find each other. If you are having trouble, find one of them. We're encouraging people to wear their conference badges. We'll bring over the conference badges that have not yet been picked up by 5pm, so if you haven't picked yours up yet, you can get it from us at the restaurant.
 
 ### Who is coming and how many:
 
-* 1 - [Ingy döt Net](/ingydotnet)
-* 1 - [Todd R](/toddr)
-* 1 - [Lee J](/leejo)
-* 1 - [Makoto](/makotots)
-* 1 - [Dimitrios](/dkechag)
-* 1 - [Olaf Alders](/oalders)
+* See: https://tprc2023.sched.com/event/1MqTV/arrival-dinners :)
