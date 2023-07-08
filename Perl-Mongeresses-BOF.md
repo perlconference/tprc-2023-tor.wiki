@@ -9,3 +9,4 @@ Normally we do this at lunch, but since lunch isn't being served with this confe
 ## Planned attendees
 
 * GeekRuthie
+* Joelle Maslak
