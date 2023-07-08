@@ -7,6 +7,7 @@
 
 ## Sunday July 9
 * 11:18 YYZ - David Shere [AAL5020](https://globe.adsb.fi/?filterCallSign=^(AAL5020))
+* 12:58 DEN✈️YYZ Joelle Maslak on AC1038
 * 13:08 ATL✈️YYZ on [JZA 8950](https://flightaware.com/live/flight/JZA8950/) - [Bruce](https://github.com/Util) and Sarah Gray
 * 16:18 YYZ - [toddr](https://github.com/toddr)
 * Makoto arriving by train
@@ -37,3 +38,6 @@
 * 13:10 YYZ✈️ATL on [DAL 2946](https://flightaware.com/live/flight/DAL2946/) - [Bruce](https://github.com/Util) and Sarah Gray
 * 18:45 YYZ - [Lee J](/leejo)
 * 23:50 YYZ - [Dimitrios Kechagias](/dkechag)
+
+## Sunday July 16
+ * 15:00 YYZ✈️ORD Joelle Maslak on UA1423
