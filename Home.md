@@ -20,7 +20,7 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 * [[For Profit Perl BOF]]
 * [[Game Night]]
 * [[Ham Radio BOF]]
-* [[Rock Climbing BOF - cancelled]]
+* [[Rock Climbing BOF ‐ cancelled]]
 
 ## Pre-Conference Activities
 
