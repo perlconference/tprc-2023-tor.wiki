@@ -4,6 +4,7 @@ Please RSVP here:
 
 * Dave Rolsky
 * Huey-Ling Chen
+* Walt Mankowski
 
 Possible restaurants (feel free to add your suggestions):
 
