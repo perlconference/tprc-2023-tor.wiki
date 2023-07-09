@@ -7,7 +7,6 @@
 
 ## Sunday July 9
 * 11:18 YYZ - David Shere [AAL5020](https://globe.adsb.fi/?filterCallSign=^(AAL5020))
-* 12:58 DEN✈️YYZ Joelle Maslak on AC1038
 * 13:08 ATL✈️YYZ on [JZA 8950](https://flightaware.com/live/flight/JZA8950/) - [Bruce](https://github.com/Util) and Sarah Gray
 * ~~16:18 YYZ - [toddr](https://github.com/toddr)~~
 * Makoto arriving by train
@@ -17,6 +16,7 @@
 ## Monday July 10
 * AM car - R Geoffrey Avery - from Philadelphia
 * 09:14 LGA✈️YYZ - [Matthew Persico](/matthewpersico)
+* 12:58 DEN✈️YYZ Joelle Maslak on AC1038
 * ~~16:05 YYZ - [Dimitrios Kechagias](/dkechag)~~
 * 17:00 YYZ - [Gene](https://tprc2023.sched.com/gene103) - Share an Uber? :)
 * 17:00 YYZ - Daina (daina@xmission.com) on Delta 1394
