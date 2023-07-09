@@ -17,7 +17,7 @@
 ## Monday July 10
 * AM car - R Geoffrey Avery - from Philadelphia
 * 09:14 LGA✈️YYZ - [Matthew Persico](/matthewpersico)
-* 16:05 YYZ - [Dimitrios Kechagias](/dkechag)
+* ~~16:05 YYZ - [Dimitrios Kechagias](/dkechag)~~
 * 17:00 YYZ - [Gene](https://tprc2023.sched.com/gene103) - Share an Uber? :)
 * 17:00 YYZ - Daina (daina@xmission.com) on Delta 1394
 
@@ -39,7 +39,7 @@
 * 11:25 YYZ - [Dave Rolsky](https://github.com/autarch)
 * 13:10 YYZ✈️ATL on [DAL 2946](https://flightaware.com/live/flight/DAL2946/) - [Bruce](https://github.com/Util) and Sarah Gray
 * 18:45 YYZ - [Lee J](/leejo)
-* 23:50 YYZ - [Dimitrios Kechagias](/dkechag)
+* ~~23:50 YYZ - [Dimitrios Kechagias](/dkechag)~~
 
 ## Sunday July 16
  * 15:00 YYZ✈️ORD Joelle Maslak on UA1423
