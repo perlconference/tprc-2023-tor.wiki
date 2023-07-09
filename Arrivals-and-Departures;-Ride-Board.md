@@ -9,7 +9,7 @@
 * 11:18 YYZ - David Shere [AAL5020](https://globe.adsb.fi/?filterCallSign=^(AAL5020))
 * 12:58 DEN✈️YYZ Joelle Maslak on AC1038
 * 13:08 ATL✈️YYZ on [JZA 8950](https://flightaware.com/live/flight/JZA8950/) - [Bruce](https://github.com/Util) and Sarah Gray
-* 16:18 YYZ - [toddr](https://github.com/toddr)
+* ~~16:18 YYZ - [toddr](https://github.com/toddr)~~
 * Makoto arriving by train
 * PM car - [Walt Mankowski](https://github.com/waltman) - from Philadelphia
 * 18:40 YYZ - [Lee J](/leejo)
