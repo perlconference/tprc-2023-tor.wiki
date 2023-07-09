@@ -16,6 +16,7 @@
 
 ## Monday July 10
 * AM car - R Geoffrey Avery - from Philadelphia
+* 09:14 YYZ - [Matthew Persico](/matthewpersico)
 * 16:05 YYZ - [Dimitrios Kechagias](/dkechag)
 * 17:00 YYZ - [Gene](https://tprc2023.sched.com/gene103) - Share an Uber? :)
 * 17:00 YYZ - Daina (daina@xmission.com) on Delta 1394
@@ -26,6 +27,7 @@
 * 18:50 YYZ - Makoto
 
 ## Friday July 14
+* 09:35 YYZ - [Matthew Persico](/matthewpersico)
 * 12:00 YYZ - David Shere [AAL5020](https://globe.adsb.fi/?filterCallSign=^(AAL5020))
 * 16:00 YYZ - Daina (daina@xmission.com) on Delta 1394
 * 18:30 YYZ - [toddr](https://github.com/toddr)
