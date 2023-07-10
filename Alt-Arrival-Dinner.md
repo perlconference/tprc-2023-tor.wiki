@@ -7,6 +7,7 @@ Please RSVP here:
 * Walt Mankowski
 * Abigail
 * Jetta Makka
+* Daniel Sockwell + Shreya Fadia
 
 Possible restaurants (feel free to add your suggestions):
 
