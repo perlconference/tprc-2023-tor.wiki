@@ -1,5 +1,7 @@
 Return to [Main Page](https://github.com/perlconference/tprc-2023-tor/wiki)
 
+![26th Floor](https://imgur.com/a/rMamODN)
+
 # Hackathons
 
 The Hackathon space is available for anyone and everyone to drop in and work on (hack) Free Open Source projects. We encourage people to join larger projects that have organized to have pick up tasks. We also encourage small projects to attend with either pick up tasks or specific problems they are looking for help solving.
