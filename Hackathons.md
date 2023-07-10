@@ -1,5 +1,7 @@
 Return to [Main Page](https://github.com/perlconference/tprc-2023-tor/wiki)
 
+The Hackathon space is the _San Francisco_ room on the _26th Floor_.
+
 [[https://i.ibb.co/PmW8p0k/26thfloor.png|26th Floor]]
 
 # Hackathons
