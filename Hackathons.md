@@ -1,6 +1,6 @@
 Return to [Main Page](https://github.com/perlconference/tprc-2023-tor/wiki)
 
-![26th Floor](https://imgur.com/a/rMamODN)
+[[https://imgur.com/a/rMamODN|26th Floor]]
 
 # Hackathons
 
