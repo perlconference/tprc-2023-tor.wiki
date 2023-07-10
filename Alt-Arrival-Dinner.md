@@ -5,6 +5,8 @@ Please RSVP here:
 * Dave Rolsky
 * Huey-Ling Chen
 * Walt Mankowski
+* Abigail
+* Jetta Makka
 
 Possible restaurants (feel free to add your suggestions):
 
