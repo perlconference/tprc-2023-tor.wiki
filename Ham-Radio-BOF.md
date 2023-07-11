@@ -4,3 +4,4 @@ Also, I'll be bringing my Baofeng UV-5R with me. Someone in my radio club pointe
 
 Add your name and callsign here if you're interested:
 * [Walt Mankowski](http://github.com/waltman) ([KC3WHU](https://www.qrz.com/db/kc3whu))
+* David Shere ([KN4SON](https://www.qrz.com/db/kn4son))
