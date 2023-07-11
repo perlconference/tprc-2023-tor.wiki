@@ -27,6 +27,8 @@ Time and price estimate provided by The Google's maps.  A 'B' with the price sho
 * 87 Elm - [The Host Fine Indian Cuisine](https://www.welcometohost.com/) - $$B - Indian ($22 lunch buffet)
 
 # 5 minute walk
+*  400 University Ave - [Duke of Cornwall](https://dukepubs.ca/duke-of-cornwall/) - $$ - British Pub (Indian, German, Irish)
+
 # 6 minute walk
 * 655 bay - [KAKA All You Can Eat](http://kakaallyoucaneat.ca/) - $$$ - Japanese ($42 lunch or dinner buffet)
 
