@@ -2,4 +2,4 @@ I ([dkechag](/dkechag)) was hoping to visit the world's first IMAX theatre, but 
 
 If anyone is interested to tag along, you can sign below (esp. for Friday night or Sat we'd need to book early).
 
-I am looking at Friday 12:00 as that still has good seating. I'll book today Wednesday the 12th.
+I am looking at Friday 12:00 as that still has good seating. I'll book it today (Wednesday the 12th).
