@@ -27,6 +27,7 @@
 * 18:50 YYZ - Makoto
 
 ## Friday July 14
+* 08:30 YYZ - Mike Weisenborn (mw@clearbuilt.com) -- leaving Doubletree 6:00am in a hired car to arrive by 6:30am.  Can share $60 with up to 2 others.
 * 09:35 YYZ✈️LGA - [Matthew Persico](/matthewpersico)
 * 12:00 YYZ - David Shere [AAL5020](https://globe.adsb.fi/?filterCallSign=^(AAL5020))
 * 16:00 YYZ - Daina (daina@xmission.com) on Delta 1394
