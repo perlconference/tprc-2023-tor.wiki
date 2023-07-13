@@ -5,4 +5,4 @@
 * [Algorithmic Music With Perl](https://ology.github.io/Perl-Algorithmic-Music/)
 
 [Dimitrios Kechagias](/dkechag)
-* [Real-World Software Optimization](https://github.com/dkechag/OptimizationTalk)
+* [Real-World Software Performance Optimization](https://github.com/dkechag/OptimizationTalk)
