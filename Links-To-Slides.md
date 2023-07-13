@@ -3,3 +3,6 @@
 
 [Gene Boggs](https://github.com/ology)
 * [Algorithmic Music With Perl](https://ology.github.io/Perl-Algorithmic-Music/)
+
+[Dimitrios Kechagias](/dkechag)
+* [Real-World Software Optimization](https://github.com/dkechag/OptimizationTalk)
