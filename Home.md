@@ -49,6 +49,7 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 
 * [[Special Requests|special-requests]]
 * [[Conference Photos|conference-photos]]
+* [[Some Tax Thoughts|tax_thoughts]] can you deduct the trip?
 
 
 ## Travel
