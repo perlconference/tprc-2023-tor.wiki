@@ -13,3 +13,6 @@
 [Joelle Maslak](https://github.com/jmaslak)
 * [How the Internet Works](https://docs.google.com/presentation/d/1w5mIbMS6g-RX3O5ymtN1CjR_G_P3XaDMug0zBh0fIgE/edit?usp=sharing)
 * [Making (some) Badly Scanned PDFs Usable - Lightning Talk](https://docs.google.com/presentation/d/1GiTHgjEHHXhBKg9UaOzPww05tuXWLtZH7SfD9KVSKbc/edit#slide=id.g22eef05b500_0_25) ([Repo](https://github.com/jmaslak/format-scan-pdf))
+
+[Dave Rolsky](/autarch)
+* [Why Do Programmers Love Rust?](https://presentations.houseabsolute.com/why-do-programmers-love-rust/)
