@@ -48,6 +48,7 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 ## Other
 
 * [[Special Requests|special-requests]]
+* [[Conference Photos|conference-photos]]
 
 
 ## Travel
