@@ -1,10 +1,10 @@
 On Friday night the Toronto Blue Jays will host the Arizona Diamondbacks.
 
-More details as we get closer, but for now just know it exists so you can plan to stay until Saturday if needed.
+We don't have tickets yet and will get some at the gate.  If anyone else wants to go slack Geoff or Walt, or write your name here.
+Unless we call an audible we will leave the hotel an hour before game time and just wing it.
 
 ## When
-* Thursday breakfast: last chance to pay for your tickets
-* Friday 6:00PM Gather at the venue
+* Friday 6:00PM Gather at the hotel
 * Friday 7:05PM tipoff/kickoff
 
 ## Details
@@ -14,3 +14,4 @@ More details as we get closer, but for now just know it exists so you can plan t
 
 * R Geoffrey Avery
 * Walt Mankowski
+* Abigail and Jett
