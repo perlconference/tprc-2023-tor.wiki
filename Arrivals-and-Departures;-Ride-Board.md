@@ -40,6 +40,7 @@
 * 11:25 YYZ - [Dave Rolsky](https://github.com/autarch)
 * 13:10 YYZ✈️ATL on [DAL 2946](https://flightaware.com/live/flight/DAL2946/) - [Bruce](https://github.com/Util) and Sarah Gray
 * 18:45 YYZ - [Lee J](/leejo)
+* 19:00 approx. [pyrrhlin](/myrrhlin) driving
 * ~~23:50 YYZ - [Dimitrios Kechagias](/dkechag)~~
 
 ## Sunday July 16
