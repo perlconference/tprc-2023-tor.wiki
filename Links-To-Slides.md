@@ -16,3 +16,6 @@
 
 [Dave Rolsky](/autarch)
 * [Why Do Programmers Love Rust?](https://presentations.houseabsolute.com/why-do-programmers-love-rust/)
+
+[Oodler](https://github.com/oodler577)
+* [Finite Element Mesh Paritioning Using OpenMP](https://raw.githubusercontent.com/oodler577/tprc-2023-tor/main/talks-archive/TPRC-2023-Finite-Element-Mesh-Paritioning-Using-OpenMP.pdf)
