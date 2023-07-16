@@ -21,4 +21,5 @@
 * [Finite Element Mesh Paritioning Using OpenMP](https://raw.githubusercontent.com/oodler577/tprc-2023-tor/main/talks-archive/TPRC-2023-Finite-Element-Mesh-Paritioning-Using-OpenMP.pdf)
 
 [Olaf Alders](https://github.com/oalders)
-* [Whither Perl?](https://www.olafalders.com/slides/whither-perl/)
+* [Whither Perl? (slides)](https://www.olafalders.com/slides/whither-perl/)
+* [Whither Perl? (video)](https://www.youtube.com/watch?v=9J_9WQ_haDs)
