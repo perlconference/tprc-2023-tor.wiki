@@ -23,3 +23,6 @@
 [Olaf Alders](https://github.com/oalders)
 * [Whither Perl? (slides)](https://www.olafalders.com/slides/whither-perl/)
 * [Whither Perl? (video)](https://www.youtube.com/watch?v=9J_9WQ_haDs)
+
+[Zaki Mughal](https://github.com/zmughal)
+* [Introduction to Numerical Computing with the Perl Data Language (PDL)](https://github.com/zmughal-biblio/talk-tprc2023-toronto-numerical-computing-with-pdl)
