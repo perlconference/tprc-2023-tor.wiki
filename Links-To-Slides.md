@@ -26,3 +26,7 @@
 
 [Zaki Mughal](https://github.com/zmughal)
 * [Introduction to Numerical Computing with the Perl Data Language (PDL)](https://github.com/zmughal-biblio/talk-tprc2023-toronto-numerical-computing-with-pdl)
+
+[Alex Beamish](https://github.com/talexb)
+* [Welcome to TPRC 2023](https://github.com/talexb/tprc2023/blob/main/Welcome%20to%20TPRC%202023.pdf)
+* [Thanks for coming to TPRC 2023](https://github.com/talexb/tprc2023/blob/main/Thanks%20for%20coming.pdf)
