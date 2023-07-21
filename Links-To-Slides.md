@@ -30,3 +30,6 @@
 [Alex Beamish](https://github.com/talexb)
 * [Welcome to TPRC 2023](https://github.com/talexb/tprc2023/blob/main/Welcome%20to%20TPRC%202023.pdf)
 * [Thanks for coming to TPRC 2023](https://github.com/talexb/tprc2023/blob/main/Thanks%20for%20coming.pdf)
+
+[Michael Conrad](https://github.com/nrdvana)
+* [App::SlideServer](https://github.com/nrdvana/perl-App-SlideServer/blob/master/example/Introduction/slides.md)
